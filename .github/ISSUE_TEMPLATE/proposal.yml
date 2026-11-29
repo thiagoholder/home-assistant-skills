@@ -1,0 +1,21 @@
+name: Proposal
+description: Suggest an improvement or a new skill.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you cannot do today
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed change
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed all personal data, entity IDs, addresses, tokens and screenshots of my home.
+          required: true

@@ -1,0 +1,16 @@
+.cache/
+.agents/
+.claude/
+skills-lock.json
+.playwright-mcp/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+.venv/
+evals/results/
+**/evals/results/
+*-workspace/
+*.skill
+.privacy-denylist
+trigger-evals/results/

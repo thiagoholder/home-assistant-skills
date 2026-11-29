@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: automations-wait-already-closed
+expected_outcome: |
+  Explains wait_for_trigger needs a change and the timeout continues by default; provides a corrected YAML.

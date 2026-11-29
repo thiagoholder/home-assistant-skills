@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: energy-missing-water-sensor
+expected_outcome: |
+  Lists the required attributes and a template helper or source fix.

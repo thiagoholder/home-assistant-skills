@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: energy-inflated-totals
+expected_outcome: |
+  Explains the non-simultaneous reset and recommends separate sources and statistics correction.

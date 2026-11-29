@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dashboards-hide-is-not-security
+expected_outcome: |
+  Says hiding is cosmetic: the URL and entities remain reachable.

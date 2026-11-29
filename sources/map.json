@@ -1,0 +1,233 @@
+{
+  "repository": "https://github.com/home-assistant/home-assistant.io",
+  "branch": "current",
+  "sparse_patterns": [
+    "/source/_docs/automation*",
+    "/source/_docs/organizing*",
+    "/source/_docs/energy*",
+    "/source/_docs/templating*",
+    "/source/_dashboards/",
+    "/source/dashboards/",
+    "/source/_template_functions/",
+    "/source/common-tasks/general*",
+    "/source/_includes/common-tasks/",
+    "/source/_includes/dashboard/",
+    "/source/_includes/energy/",
+    "/source/_includes/organizing/",
+    "/source/_includes/integrations/remove_device_service*",
+    "/LICENSE.md"
+  ],
+  "skills": {
+    "ha-maintenance": {
+      "url": "https://www.home-assistant.io/common-tasks/general/",
+      "scope": [
+        "source/common-tasks/general.markdown",
+        "source/common-tasks/general/*.markdown",
+        "source/_includes/common-tasks/define_custom_polling.md",
+        "source/_includes/common-tasks/enable_entities.md",
+        "source/_includes/integrations/remove_device_service*.md"
+      ],
+      "references": {
+        "backups.md": [
+          "source/common-tasks/general/backups.markdown"
+        ],
+        "updating.md": [
+          "source/common-tasks/general/updating.markdown"
+        ],
+        "restarting.md": [
+          "source/common-tasks/general/restarting.markdown"
+        ],
+        "logs.md": [
+          "source/common-tasks/general/logs.markdown"
+        ],
+        "entities-and-polling.md": [
+          "source/common-tasks/general.markdown",
+          "source/_includes/common-tasks/define_custom_polling.md",
+          "source/_includes/common-tasks/enable_entities.md",
+          "source/_includes/integrations/remove_device_service*.md"
+        ]
+      }
+    },
+    "ha-automations": {
+      "url": "https://www.home-assistant.io/docs/automation/",
+      "scope": [
+        "source/_docs/automation.markdown",
+        "source/_docs/automation/*.markdown"
+      ],
+      "references": {
+        "concepts.md": [
+          "source/_docs/automation.markdown",
+          "source/_docs/automation/basics.markdown",
+          "source/_docs/automation/how-automations-react-to-changes.markdown",
+          "source/_docs/automation/which-tool-to-use.markdown",
+          "source/_docs/automation/building-blocks.markdown",
+          "source/_docs/automation/editor.markdown"
+        ],
+        "triggers.md": [
+          "source/_docs/automation/trigger.markdown",
+          "source/_docs/automation/durations.markdown"
+        ],
+        "conditions-and-targets.md": [
+          "source/_docs/automation/condition.markdown",
+          "source/_docs/automation/targets.markdown"
+        ],
+        "actions-and-modes.md": [
+          "source/_docs/automation/action.markdown",
+          "source/_docs/automation/modes.markdown"
+        ],
+        "trigger-data.md": [
+          "source/_docs/automation/trigger-data.markdown"
+        ],
+        "yaml-and-blueprints.md": [
+          "source/_docs/automation/yaml.markdown",
+          "source/_docs/automation/using_blueprints.markdown"
+        ],
+        "testing-and-troubleshooting.md": [
+          "source/_docs/automation/testing.markdown",
+          "source/_docs/automation/troubleshooting.markdown"
+        ]
+      }
+    },
+    "ha-dashboards": {
+      "url": "https://www.home-assistant.io/dashboards",
+      "scope": [
+        "source/dashboards/*.markdown",
+        "source/_dashboards/*.markdown",
+        "source/_includes/dashboard/edit_dashboard.md",
+        "source/_includes/dashboard/add_picture_to_card.md"
+      ],
+      "references": {
+        "dashboards-and-views.md": [
+          "source/dashboards/index.markdown",
+          "source/dashboards/dashboards.markdown",
+          "source/dashboards/views.markdown",
+          "source/_dashboards/sections.markdown",
+          "source/_dashboards/masonry.markdown",
+          "source/_dashboards/panel.markdown",
+          "source/_dashboards/sidebar.markdown",
+          "source/_includes/dashboard/edit_dashboard.md"
+        ],
+        "cards.md": [
+          "source/dashboards/cards.markdown",
+          "source/dashboards/header-footer.markdown",
+          "source/_dashboards/conditional.markdown",
+          "source/_dashboards/entities.markdown",
+          "source/_dashboards/entity-filter.markdown",
+          "source/_dashboards/picture-elements.markdown",
+          "source/_dashboards/heading.markdown",
+          "source/_dashboards/tile.markdown",
+          "source/_includes/dashboard/add_picture_to_card.md"
+        ],
+        "badges.md": [
+          "source/dashboards/badges.markdown"
+        ],
+        "features.md": [
+          "source/dashboards/features.markdown"
+        ],
+        "actions-and-naming.md": [
+          "source/dashboards/actions.markdown",
+          "source/dashboards/naming.markdown"
+        ],
+        "card-index.md": [
+          "source/_dashboards/*.markdown"
+        ]
+      },
+      "generated": [
+        "card-index.md"
+      ]
+    },
+    "ha-organization": {
+      "url": "https://www.home-assistant.io/docs/organizing/",
+      "scope": [
+        "source/_docs/organizing.markdown",
+        "source/_docs/organizing/*.markdown",
+        "source/_includes/organizing/*.md"
+      ],
+      "references": {
+        "areas-and-floors.md": [
+          "source/_docs/organizing.markdown",
+          "source/_docs/organizing/areas.markdown",
+          "source/_docs/organizing/floors.markdown",
+          "source/_includes/organizing/reorder-areas.md"
+        ],
+        "labels-and-categories.md": [
+          "source/_docs/organizing/labels.markdown",
+          "source/_docs/organizing/categories.markdown"
+        ],
+        "tables.md": [
+          "source/_docs/organizing/tables.markdown"
+        ]
+      }
+    },
+    "ha-energy": {
+      "url": "https://www.home-assistant.io/docs/energy/",
+      "scope": [
+        "source/_docs/energy.markdown",
+        "source/_docs/energy/*.markdown",
+        "source/_includes/energy/*.md"
+      ],
+      "references": {
+        "electricity-solar-battery.md": [
+          "source/_docs/energy.markdown",
+          "source/_docs/energy/electricity-grid.markdown",
+          "source/_docs/energy/solar-panels.markdown",
+          "source/_docs/energy/battery.markdown",
+          "source/_includes/energy/ct_clamp.md",
+          "source/_includes/energy/rtl_sdr.md"
+        ],
+        "gas-water-devices.md": [
+          "source/_docs/energy/gas.markdown",
+          "source/_docs/energy/water.markdown",
+          "source/_docs/energy/individual-devices.markdown",
+          "source/_docs/energy/home-consumption.markdown"
+        ],
+        "troubleshooting.md": [
+          "source/_docs/energy/faq.markdown"
+        ]
+      }
+    },
+    "ha-templating": {
+      "url": "https://www.home-assistant.io/docs/templating/",
+      "scope": [
+        "source/_docs/templating.markdown",
+        "source/_docs/templating/*.markdown",
+        "source/_template_functions/*.markdown"
+      ],
+      "references": {
+        "syntax-and-types.md": [
+          "source/_docs/templating/introduction.markdown",
+          "source/_docs/templating/syntax.markdown",
+          "source/_docs/templating/types.markdown",
+          "source/_docs/templating/loops-and-conditions.markdown",
+          "source/_docs/templating/python-methods.markdown"
+        ],
+        "states-and-time.md": [
+          "source/_docs/templating/states.markdown",
+          "source/_docs/templating/dates-and-times.markdown"
+        ],
+        "where-to-use.md": [
+          "source/_docs/templating.markdown",
+          "source/_docs/templating/where-to-use.markdown",
+          "source/_docs/templating/yaml.markdown",
+          "source/_docs/templating/limited-templates.markdown",
+          "source/_docs/templating/custom-templates.markdown"
+        ],
+        "patterns.md": [
+          "source/_docs/templating/patterns.markdown",
+          "source/_docs/templating/tutorial-average-temperature.markdown",
+          "source/_docs/templating/tutorial-battery-alerts.markdown"
+        ],
+        "debugging-and-errors.md": [
+          "source/_docs/templating/debugging.markdown",
+          "source/_docs/templating/errors.markdown"
+        ],
+        "function-index.md": [
+          "source/_template_functions/*.markdown"
+        ]
+      },
+      "generated": [
+        "function-index.md"
+      ]
+    }
+  }
+}

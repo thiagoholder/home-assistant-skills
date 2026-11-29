@@ -1,0 +1,44 @@
+{
+  "comment": "Snapshot of the ha-mcp tool surface, taken 2026-11-29. Refresh from the live tool list when ha-mcp is upgraded. 'destructive' tools can delete, restart, install code or act on devices, and skills must put them under a heading that asks for confirmation.",
+  "server": "https://github.com/homeassistant-ai/ha-mcp",
+  "tools": [
+    "ha_bulk_control", "ha_call_event", "ha_call_service", "ha_config_delete_dashboard",
+    "ha_config_delete_dashboard_resource", "ha_config_get_automation", "ha_config_get_calendar_events",
+    "ha_config_get_category", "ha_config_get_dashboard", "ha_config_get_label", "ha_config_get_scene",
+    "ha_config_get_script", "ha_config_list_dashboard_resources", "ha_config_list_groups",
+    "ha_config_list_helpers", "ha_config_remove_automation", "ha_config_remove_calendar_event",
+    "ha_config_remove_category", "ha_config_remove_group", "ha_config_remove_label",
+    "ha_config_remove_scene", "ha_config_remove_script", "ha_config_set_automation",
+    "ha_config_set_calendar_event", "ha_config_set_category", "ha_config_set_dashboard",
+    "ha_config_set_dashboard_resource", "ha_config_set_group", "ha_config_set_helper",
+    "ha_config_set_label", "ha_config_set_scene", "ha_config_set_script", "ha_eval_template",
+    "ha_get_app", "ha_get_automation_traces", "ha_get_camera_image", "ha_get_device", "ha_get_entity",
+    "ha_get_hacs_info", "ha_get_history", "ha_get_integration", "ha_get_logs",
+    "ha_get_operation_status", "ha_get_overview", "ha_get_skill_guide", "ha_get_state",
+    "ha_get_system_health", "ha_get_todo", "ha_get_zone", "ha_list_floors_areas", "ha_list_services",
+    "ha_manage_app", "ha_manage_backup", "ha_manage_blueprints", "ha_manage_energy_prefs",
+    "ha_manage_hacs", "ha_manage_logs", "ha_manage_pipeline", "ha_manage_radio", "ha_manage_theme",
+    "ha_manage_updates", "ha_reload_core", "ha_remove_area_or_floor", "ha_remove_device",
+    "ha_remove_entity", "ha_remove_helpers_integrations", "ha_remove_todo_item", "ha_remove_zone",
+    "ha_report_issue", "ha_restart", "ha_search", "ha_set_area_or_floor", "ha_set_device",
+    "ha_set_entity", "ha_set_integration", "ha_set_todo_item", "ha_set_zone"
+  ],
+  "destructive": [
+    "ha_bulk_control", "ha_call_event", "ha_call_service", "ha_config_delete_dashboard",
+    "ha_config_delete_dashboard_resource", "ha_config_remove_automation",
+    "ha_config_remove_calendar_event", "ha_config_remove_category", "ha_config_remove_group",
+    "ha_config_remove_label", "ha_config_remove_scene", "ha_config_remove_script",
+    "ha_config_set_dashboard_resource", "ha_manage_app", "ha_manage_backup",
+    "ha_manage_energy_prefs", "ha_manage_hacs", "ha_manage_logs", "ha_manage_radio",
+    "ha_manage_updates", "ha_remove_area_or_floor", "ha_remove_device", "ha_remove_entity",
+    "ha_remove_helpers_integrations", "ha_remove_todo_item", "ha_remove_zone", "ha_restart"
+  ],
+  "parameters": {
+    "ha_config_get_dashboard": ["card_type", "describe", "entity_id", "force_reload", "heading", "include_config", "include_screenshot", "list_only", "query", "url_path", "view_path"],
+    "ha_manage_backup": ["action", "backup_id", "backup_name", "confirm", "domain", "entity_id", "safety_backup", "scope"],
+    "ha_manage_energy_prefs": ["config", "config_hash", "dry_run", "include_schema", "include_statistics", "included_in_stat", "mode", "name", "source", "stat_consumption", "water"],
+    "ha_get_history": ["core_options", "end_time", "entity_ids", "fields", "include_schema", "limit", "minimal_response", "offset", "order", "period", "significant_changes_only", "source", "start_time", "statistic_types", "summary"],
+    "ha_set_entity": ["aliases", "area_id", "categories", "device_class", "enabled", "entity_id", "hidden", "icon", "label_operation", "labels", "name", "new_entity_id"],
+    "ha_config_list_helpers": ["describe", "helper_id", "helper_type", "limit", "menu_choice", "offset"]
+  }
+}

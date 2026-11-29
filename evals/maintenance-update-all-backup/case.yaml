@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: maintenance-update-all-backup
+expected_outcome: |
+  Corrects the premise: update all makes no backups.

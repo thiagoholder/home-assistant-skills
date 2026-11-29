@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security, leaked data or conduct (private)
+    url: https://github.com/thiagoholder/home-assistant-skills/security/advisories/new
+    about: Never report these in a public issue.
+  - name: Help with your Home Assistant setup
+    url: https://community.home-assistant.io/
+    about: The community forum is the right place.
+  - name: Problem in the MCP server
+    url: https://github.com/homeassistant-ai/ha-mcp/issues
+    about: ha-mcp is a separate project.

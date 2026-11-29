@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: automations-pasted-yaml-vanishes
+expected_outcome: |
+  Explains the editor keeps the new key and silently drops the old one, then shows the current syntax.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: organization-area-misses-light
+expected_outcome: |
+  Lists the documented reasons an entity is outside an area target.

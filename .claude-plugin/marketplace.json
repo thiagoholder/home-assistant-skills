@@ -1,0 +1,15 @@
+{
+  "name": "thiagoholder-home-assistant",
+  "description": "Home Assistant skills for Claude.",
+  "owner": {
+    "name": "thiagoholder",
+    "url": "https://github.com/thiagoholder"
+  },
+  "plugins": [
+    {
+      "name": "home-assistant-skills",
+      "source": "./",
+      "description": "Specialist Home Assistant skills distilled from the official documentation."
+    }
+  ]
+}

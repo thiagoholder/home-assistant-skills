@@ -1,0 +1,26 @@
+#!/bin/sh
+# Refuse commits that carry personal data or a personal commit address.
+set -eu
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+
+email=$(git config user.email || true)
+case "$email" in
+  *@users.noreply.github.com) ;;
+  *)
+    echo "pre-commit: set a GitHub noreply address (git config user.email ID+USER@users.noreply.github.com)" >&2
+    exit 1
+    ;;
+esac
+
+if [ -x .venv/Scripts/python.exe ]; then
+  python=.venv/Scripts/python.exe
+elif [ -x .venv/bin/python ]; then
+  python=.venv/bin/python
+elif command -v python3 >/dev/null 2>&1 && python3 -c "" >/dev/null 2>&1; then
+  python=python3
+else
+  python=python
+fi
+
+exec "$python" tools/scan_privacy.py --staged

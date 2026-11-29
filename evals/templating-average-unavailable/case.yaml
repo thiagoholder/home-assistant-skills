@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: templating-average-unavailable
+expected_outcome: |
+  Excludes unavailable values, handles the empty case and mentions the built-in helper.

@@ -1,0 +1,21 @@
+{
+  "name": "home-assistant-skills",
+  "version": "0.1.0",
+  "description": "Specialist skills for Home Assistant, distilled from the official documentation and wired to the ha-mcp server: maintenance, automations, dashboards, organization, energy and templating.",
+  "author": {
+    "name": "thiagoholder",
+    "url": "https://github.com/thiagoholder"
+  },
+  "repository": "https://github.com/thiagoholder/home-assistant-skills",
+  "license": "MIT AND CC-BY-NC-SA-4.0",
+  "keywords": [
+    "home-assistant",
+    "smart-home",
+    "skills",
+    "ha-mcp",
+    "automation",
+    "dashboards",
+    "jinja",
+    "energy"
+  ]
+}

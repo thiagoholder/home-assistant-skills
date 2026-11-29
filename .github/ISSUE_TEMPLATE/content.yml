@@ -1,0 +1,31 @@
+name: Wrong or outdated guidance
+description: A skill states something that is wrong, outdated or unsafe.
+labels: [documentation]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      placeholder: skills/ha-energy/references/troubleshooting.md
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: The statement and why it is wrong
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      placeholder: Link to the documentation page
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed all personal data, entity IDs, addresses, tokens and screenshots of my home.
+          required: true

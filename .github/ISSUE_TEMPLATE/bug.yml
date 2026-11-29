@@ -1,0 +1,36 @@
+name: Bug
+description: A skill does not load, loads at the wrong time or behaves badly, or a tool or test fails.
+labels: [bug]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Skill or tool
+      placeholder: ha-automations, tools/sync_docs.py
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What you asked or ran
+      description: Use invented names, never data from your home.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: Claude Code, Home Assistant, ha-mcp, model
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed all personal data, entity IDs, addresses, tokens and screenshots of my home.
+          required: true
