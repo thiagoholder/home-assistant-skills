@@ -5,7 +5,7 @@ Installing or skipping needs an administrator account. Updates are listed in **S
 | Task | How |
 |---|---|
 | Update Home Assistant itself | Prepare a backup and read the release notes. OS: see https://www.home-assistant.io/common-tasks/os/. Container: replace the container (it does not appear on the Updates page), see https://www.home-assistant.io/common-tasks/container/ |
-| Update one app, integration or device | Select it, review versions and release notes, for apps choose **Keep backup of the last version**, **Update** |
+| Update one app, integration or device | Select it, review versions and release notes and any message above them (information, warning or error, for example a battery device that takes hours or must be woken, or must not be interrupted), for apps choose **Keep backup of the last version**, **Update** |
 | Update a whole card | **Update all**. Creates **no** backups, not even for apps. Not offered for the Home Assistant card |
 | Skip a version | Select it > **Skip**; hidden until a newer one. An auto-updating app needs **Auto update** off first |
 | Restore a skipped one | Three dots > **Show skipped updates** > select > **Clear skipped** |

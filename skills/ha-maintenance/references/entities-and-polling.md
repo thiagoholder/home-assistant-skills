@@ -1,4 +1,4 @@
-# Entities, polling and removing integrations
+# Entities, polling and integrations
 
 ## Disabled entities
 
@@ -32,12 +32,17 @@ actions:
       entity_id: sensor.inverter_power
 ```
 
+## Adding an integration or another instance
+
+**Settings** > **Devices & services** > **Add integration** > search > follow the integration's own steps > in **Name and assign**, optionally name each device or service and pick an area > **Finish** (**Skip and finish** if nothing changed). For another instance, open the integration and use its add button (**Add device**, **Add hub**, **Add service** or **Add entry**); no button means only one instance is allowed, as with MQTT.
+
 ## Removing an integration instance
 
-**Settings** > **Devices & services** > integration card > entry's three dots > **Delete** > confirm. Its devices and entities are deleted too. Restart if asked. If offered to delete application credentials, keeping them makes re-adding automatic. Some integrations also need steps on the device or service: check their documentation.
+**Settings** > **Devices & services** > integration card > three dots next to the entry (listed under **Devices**, **Hubs**, **Services** or **Integration entries**) > **Delete** > confirm. Its devices and entities are deleted too. Restart if asked. If offered to delete application credentials, keeping them makes re-adding automatic. Some integrations also need steps on the device or service: check their documentation.
 
 ## Sources
 
 Adapted from the Home Assistant documentation (CC BY-NC-SA 4.0), summarised and reworded.
 
 - https://www.home-assistant.io/common-tasks/general/
+- https://www.home-assistant.io/common-tasks/general/integrations/

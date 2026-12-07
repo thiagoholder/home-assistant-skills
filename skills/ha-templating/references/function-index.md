@@ -4,7 +4,7 @@
 
 Every function, filter and test in the official reference, grouped by category. Search this file for the name or for a word from the description; do not read it from top to bottom.
 
-Documentation commit: `fc0ac739653e72042a79db9fc14f5149c262c86a`.
+Documentation commit: `bf477ab7f12136d8c60a1bbde9f05e180f34c93c`.
 
 ## Categories
 
@@ -15,7 +15,7 @@ area, collection, comparison, datetime, device, encoding, entity, floor, functio
 - [`area_devices`](https://www.home-assistant.io/template-functions/area_devices/) — Returns a list of device IDs associated with a given area. `area_devices(area_name_or_id: str) -> list[str]` (function/filter, since 2021.11)
 - [`area_entities`](https://www.home-assistant.io/template-functions/area_entities/) — Returns a list of entity IDs associated with a given area. `area_entities(area_name_or_id: str) -> list[str]` (function/filter, since 2021.11)
 - [`area_id`](https://www.home-assistant.io/template-functions/area_id/) — Returns the area ID for a given area name, entity ID, or device ID. `area_id(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2021.11)
-- [`area_name`](https://www.home-assistant.io/template-functions/area_name/) — Returns the friendly name of an area from its ID, entity ID, or device ID. `area_name(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2021.11)
+- [`area_name`](https://www.home-assistant.io/template-functions/area_name/) — Returns the name of an area from its ID, entity ID, or device ID. `area_name(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2021.11)
 - [`areas`](https://www.home-assistant.io/template-functions/areas/) — Returns a list of all area IDs in your Home Assistant instance. `areas() -> list[str]` (function, since 2021.11)
 
 ## collection
@@ -113,7 +113,7 @@ area, collection, comparison, datetime, device, encoding, entity, floor, functio
 - [`floor_areas`](https://www.home-assistant.io/template-functions/floor_areas/) — Returns a list of area IDs that belong to a given floor. `floor_areas(floor_id_or_name: str) -> list[str]` (function/filter, since 2024.1)
 - [`floor_entities`](https://www.home-assistant.io/template-functions/floor_entities/) — Returns a list of entity IDs for all entities on a given floor. `floor_entities(floor_id_or_name: str) -> list[str]` (function/filter, since 2024.1)
 - [`floor_id`](https://www.home-assistant.io/template-functions/floor_id/) — Returns the floor ID for a given floor name, area name, device ID, or entity ID. `floor_id(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2024.1)
-- [`floor_name`](https://www.home-assistant.io/template-functions/floor_name/) — Returns the friendly name of a floor from its ID, area name, device ID, or entity ID. `floor_name(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2024.1)
+- [`floor_name`](https://www.home-assistant.io/template-functions/floor_name/) — Returns the name of a floor from its ID, area name, device ID, or entity ID. `floor_name(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2024.1)
 - [`floors`](https://www.home-assistant.io/template-functions/floors/) — Returns a list of all floor IDs in your Home Assistant instance. `floors() -> list[str]` (function, since 2024.1)
 
 ## functional
@@ -140,7 +140,7 @@ area, collection, comparison, datetime, device, encoding, entity, floor, functio
 - [`label_devices`](https://www.home-assistant.io/template-functions/label_devices/) — Returns a list of device IDs that have a specific label assigned. `label_devices(label_id_or_name: str) -> list[str]` (function/filter, since 2024.4)
 - [`label_entities`](https://www.home-assistant.io/template-functions/label_entities/) — Returns a list of entity IDs that have a specific label assigned. `label_entities(label_id_or_name: str) -> list[str]` (function/filter, since 2024.4)
 - [`label_id`](https://www.home-assistant.io/template-functions/label_id/) — Returns the label ID for a given label name. `label_id(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2024.4)
-- [`label_name`](https://www.home-assistant.io/template-functions/label_name/) — Returns the friendly name of a label from its ID. `label_name(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2024.4)
+- [`label_name`](https://www.home-assistant.io/template-functions/label_name/) — Returns the name of a label from its ID. `label_name(lookup_value: str) -> str \| None` (function/filter, not in limited templates, since 2024.4)
 - [`labels`](https://www.home-assistant.io/template-functions/labels/) — Returns a list of all label IDs, or the labels assigned to a specific entity, device, or area. `labels() -> list[str] labels(lookup_value: str) -> list[str]` (function/filter, since 2024.4)
 
 ## math
@@ -258,6 +258,7 @@ area, collection, comparison, datetime, device, encoding, entity, floor, functio
 - [`string`](https://www.home-assistant.io/template-functions/string/) — Converts a value to its string representation. `value \| string() -> str` (filter, since 0.7)
 - [`string_like`](https://www.home-assistant.io/template-functions/string_like/) — Tests whether a value is a string, bytes, or bytearray. `string_like(value: Any) -> bool` (test, since 2023.11)
 - [`string`](https://www.home-assistant.io/template-functions/string_test/) — Tests whether a value is a string type. `string(value: Any) -> bool` (test, since 0.7)
+- [`timedelta`](https://www.home-assistant.io/template-functions/timedelta_test/) — Tests whether a value is a timedelta. `timedelta(value: Any) -> bool` (test, since 2026.12)
 - [`tojson`](https://www.home-assistant.io/template-functions/tojson/) — Serializes a value to a JSON-formatted string. `value \| tojson(indent: int \| None = None) -> str` (filter, since 0.7)
 - [`true`](https://www.home-assistant.io/template-functions/true_test/) — Tests whether a value is true. `true(value: Any) -> bool` (test, since 0.7)
 - [`tuple`](https://www.home-assistant.io/template-functions/tuple_test/) — Tests whether a value is a tuple. `tuple(value: Any) -> bool` (test, since 2023.11)

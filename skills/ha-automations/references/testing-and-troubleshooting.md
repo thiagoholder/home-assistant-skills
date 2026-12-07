@@ -80,7 +80,7 @@ A downloaded trace can contain secrets, webhook IDs, coordinates, addresses, pho
 | Date helper fires at midnight | Helper has no time component |
 | Timestamp trigger never fires | Time is in the past, or entity unavailable |
 | DST | A time in the skipped hour does not run; in the repeated hour it runs twice |
-| Unknown cause of a change | Entity **Activity** shows who or what; **Related** lists users of the entity. "No cause was recorded" usually means a change from outside Home Assistant |
+| Unknown cause of a change | Entity **Activity** shows who or what; **Settings** > **Tools** > **Action history** lists every action performed in a date range and what performed it; **Related** lists users of the entity. "No cause was recorded" usually means a change from outside Home Assistant; check Action history before blaming the device |
 
 ## Condition surprises
 

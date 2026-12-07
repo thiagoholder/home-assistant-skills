@@ -19,6 +19,8 @@ In sections view the **Layout** tab sets columns and rows, **Fit height to conte
 
 Pictures can be uploaded, given as a local path, or as a web URL.
 
+Edit, move and delete cards only on dashboards you built (take control of template ones first; Overview has its own rules, see dashboards-and-views). In edit mode: open the editor by selecting the card (sections) or **Edit** below it (other views), change **Config**, **Visibility** or **Layout**, **Save**, **Done**. Move: drag in sections; elsewhere **Decrease card position**/**Increase card position** or type the position. Delete: card **Menu** (sections) or **More options** (others) > **Delete**; immediate, **Undo** in the message restores it.
+
 ## Visibility conditions
 
 On cards, badges and sections (`visibility`); all listed conditions must pass. Edit mode always shows cards, so test outside it.
@@ -70,6 +72,8 @@ Special rows: `attribute` (needs both `type: attribute` and `attribute:`, otherw
 Required: `type`, `image`, `elements`. Element types: `state-badge`, `state-icon`, `state-label`, `action-button`, `icon`, `image`, `conditional`, and custom.
 
 `style` positions elements with CSS; coordinates refer to the element's center unless `transform: none`. `state_image` and `state_filter` switch images or CSS filters per state.
+
+In the card editor preview, select an element to open it, drag it, or select a spot to move the selected one there (elements covering over half the image drag only once selected). The position is written in percent to one decimal, to `right`/`bottom` if the element uses them, otherwise `left`/`top`. Dragging is blocked when the style sets both `left` and `right` (or `top` and `bottom`), uses `inset`, a non-percent position (`20px`, `calc()`), or a `position` other than `absolute`, and for conditional elements: edit those in YAML.
 
 ```yaml
 type: picture-elements

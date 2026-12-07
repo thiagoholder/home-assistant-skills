@@ -56,5 +56,6 @@ Logs hold personal data and sometimes credentials. Never paste or send them anyw
 | [updating](references/updating.md) | Finding, installing, skipping and automating updates |
 | [restarting](references/restarting.md) | Reload, restart, safe mode, reboot, shutdown, and their actions and commands |
 | [logs](references/logs.md) | Viewing, downloading, redacting and locating logs |
-| [entities-and-polling](references/entities-and-polling.md) | Disabled entities, polling interval, push versus polling, removing an integration |
+| [entities-and-polling](references/entities-and-polling.md) | Disabled entities, polling interval, push versus polling, adding or removing an integration |
+| [configuring-with-ai](references/configuring-with-ai.md) | Home Assistant's own AI tools (Assist with AI, its MCP server): what they can change, the risks, read-only mode |
 | [ha-mcp](references/ha-mcp.md) | Doing any of this through ha-mcp |

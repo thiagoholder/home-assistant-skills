@@ -58,8 +58,10 @@ Actions: `automation.turn_on`, `automation.turn_off` (stops running actions by d
 ## Editor
 
 - The table can be searched, filtered (area, floor, device, entity, label, category, blueprint), grouped and bulk edited. YAML automations without `id` cannot be selected.
+- Bulk **Delete selected** (selection mode, **Action** menu) is permanent and removes only automations stored in `automations.yaml` (UI-created ones); a **Delete failed** dialog counts the rest, and the others are still deleted.
 - Menu offers **Edit in YAML**, **Rename** (does not change the entity ID; change it under **Settings** in the same menu), **Change mode**, **Duplicate**, **Disable**, **Delete** (irreversible), **Run actions**, **Traces**.
 - Each trigger, condition and action can be renamed (`alias`), noted, disabled, duplicated, copied or moved. Undo and redo work after saving too.
+- **Replace** (row menu) swaps one for another in the same place. Kept: the target (minus items the new one cannot use), options with the same name and input kind, trigger ID, trigger variables, note, **Continue on error**, disabled state, and the response variable if the new action returns one. Dropped: the name, and options the new one lacks or takes in another form. **Undo** reverts it. Blocks that contain others (**Choose**, **If-then**, **Repeat**, parallel, sequence, **Wait for a trigger**, **And**, **Or**, **Not**) cannot be replaced.
 - Pasting YAML into the visual editor adds it, or asks to append or replace.
 - Selecting a target that covers several entities shows how many and which are included.
 
