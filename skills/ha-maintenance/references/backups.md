@@ -34,7 +34,7 @@ To shrink backups: check the database size under **Settings** > **System** > **R
 
 ## Automatic backups
 
-**Set up backups** > download the **emergency kit** (holds the encryption key) and keep it elsewhere > choose **Recommended** (daily, everything except media, share and local apps, keep 3, stored locally and on Home Assistant Cloud if logged in) or **Custom**:
+**Set up backups** > download the **emergency kit** (holds the encryption key) and keep it elsewhere > choose **Recommended** (daily, everything except media, share and local apps, keep 3, stored locally and on Home Assistant Link (formerly Home Assistant Cloud) if logged in) or **Custom**:
 
 - Schedule: daily or chosen days; **System optimal** or a custom time when all locations are reachable.
 - Retention by count or days. It deletes only automatic backups, not manual ones.
@@ -46,13 +46,13 @@ The `backup.create_automatic` action builds custom schedules or conditions in an
 
 ## Locations and encryption
 
-Keep a copy off the device, ideally off site: network storage, a cloud integration, or Home Assistant Cloud (one backup, up to 5 GB, always encrypted, replaced by each new upload, manual ones included). Network storage and local disks must be added with the **Backup** usage to be listed. Per location (cog icon), encryption and retention can differ.
+Keep a copy off the device, ideally off site: network storage, a cloud integration, or Home Assistant Link (one backup, up to 5 GB, always encrypted, replaced by each new upload, manual ones included). Network storage and local disks must be added with the **Backup** usage to be listed. Per location (cog icon), encryption and retention can differ.
 
 ## Manual backup, download, delete
 
 - Create: **Backup now** > **Manual backup** > data > name and locations > **Create backup**.
 - Download: **Show all backups** > three dots > **Download** (or **Download from this location**). Downloads are decrypted on the fly, so they hold secrets in clear text; an encrypted download is also possible.
-- Delete: **Show all backups**, select, **Delete**. This removes it from all locations including Home Assistant Cloud. Keep at least one recent backup.
+- Delete: **Show all backups**, select, **Delete**. This removes it from all locations including Home Assistant Link. Keep at least one recent backup.
 
 ## App update backups
 
@@ -64,9 +64,9 @@ Restoring overwrites the selected parts. A large restore can take about 45 minut
 
 On OS it starts only with internet access (it contacts `checkonline.home-assistant.io`), at least 2 GB free and a healthy system.
 
-**Current system:** **Show all backups** (upload the file first if needed) > select > choose parts > enter the key if it differs > **Restore**. Network storage with the same name is replaced. Log in afterwards with the credentials valid when the backup was made.
+**Current system:** **Show all backups** (upload the file first if needed) > select > choose parts (only parts present in the archive are listed: **Settings and history**, or **Settings** without history, with the creating version; **Share folder**; **Local apps folder**; **SSL certificates**; **Media**; each app with its data) > enter the key if it differs > **Restore**. Network storage with the same name is replaced. Log in afterwards with the credentials valid when the backup was made.
 
-**New device or factory reset (onboarding):** plug radios into the new device, upload the backup or sign in to Home Assistant Cloud, select parts, enter the key from the emergency kit of the original system, restore. The target needs more storage than the old system uses plus 2 GB. Afterwards check network storage, wake battery devices, and migrate ZHA if the Zigbee radio changed. If the old setup served HTTPS directly, use `https://`.
+**New device or factory reset (onboarding):** plug radios into the new device, upload the backup or sign in to Home Assistant Link, select parts, enter the key from the emergency kit of the original system, restore. The target needs more storage than the old system uses plus 2 GB. Afterwards check network storage, wake battery devices, and migrate ZHA if the Zigbee radio changed. If the old setup served HTTPS directly, use `https://`.
 
 After restoring settings, new backups use the key saved in them: download the emergency kit again.
 

@@ -30,6 +30,14 @@ Typical cause: a template or group sensor summing meters that reset on a schedul
 
 Also check for a missing upstream device relationship.
 
+## Battery charged from the grid shows as solar
+
+With **Only total in and out**, the dashboard estimates battery flows per period (hour in a day view, day in a week or month view, month in a year view). Solar production in the same period as charging is counted as solar charging first, so night grid charging can look like solar in a week view. Fix: switch to **Separately for grid, solar and home** if the battery has per-direction sensors.
+
+## Live power has the wrong sign
+
+Set **Type of power measurement** on the grid or battery source to **Inverted** instead of building an inverting template sensor. See the electricity-solar-battery reference for the conventions.
+
 ## No data today
 
 Provider statistics can be delayed several days. Select an earlier date.

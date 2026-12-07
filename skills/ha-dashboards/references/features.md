@@ -36,6 +36,11 @@ Options for each type (for example `modes`, `controls`, `commands`, `style`) are
 | Water heater | `water-heater-operation-modes`, `target-temperature` |
 | Weather | `temperature-forecast`, `precipitation-forecast` |
 
+Notable options:
+
+- `bar-gauge`: `min`, `max`, and colors by value through `severity` (`green`, `yellow`, `red` start values) or `segments` (list of `from` and any CSS `color`; overrides `severity`).
+- `fan-speed`: `style` `buttons` or `slider`. On/off-only fans always show buttons, more than 10 speeds always a slider; 2 to 5 default to buttons, 6 to 10 to a slider. Buttons that do not fit the card width fall back to a slider.
+
 Controls for locks, alarms, garage covers and valves act immediately: weigh that before putting them on a shared screen.
 
 ## Sources

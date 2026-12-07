@@ -34,7 +34,7 @@ Templates are not allowed in actions; call a script that does the templating.
 
 ## Naming
 
-The default name combines parent device (child devices), device and entity name. The device part is left out when the entity has its own area. A main entity shows just the device name. Rename the entity or device to change it everywhere; set `name` to change one card or badge.
+The default name combines parent device (child devices), device and entity name. The device part is left out when the entity has its own area. A main entity shows just the device name; an entity without a device shows its own name. Area and floor are never part of the default name; add them with `name`. Rename the entity or device to change it everywhere; set `name` to change one card or badge. In a card with several entities, such as the entities card, `name` is set per entity.
 
 `name` accepts a string, an object, or a list of objects joined with spaces (missing parts are skipped):
 

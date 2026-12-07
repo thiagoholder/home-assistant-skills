@@ -44,7 +44,11 @@
           "source/common-tasks/general.markdown",
           "source/_includes/common-tasks/define_custom_polling.md",
           "source/_includes/common-tasks/enable_entities.md",
-          "source/_includes/integrations/remove_device_service*.md"
+          "source/_includes/integrations/remove_device_service*.md",
+          "source/common-tasks/general/integrations.markdown"
+        ],
+        "configuring-with-ai.md": [
+          "source/common-tasks/general/configuring-with-ai.markdown"
         ]
       }
     },
@@ -105,7 +109,8 @@
           "source/_dashboards/masonry.markdown",
           "source/_dashboards/panel.markdown",
           "source/_dashboards/sidebar.markdown",
-          "source/_includes/dashboard/edit_dashboard.md"
+          "source/_includes/dashboard/edit_dashboard.md",
+          "source/dashboards/customizing-the-sidebar.markdown"
         ],
         "cards.md": [
           "source/dashboards/cards.markdown",

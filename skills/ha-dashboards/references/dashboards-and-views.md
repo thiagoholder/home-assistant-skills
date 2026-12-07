@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [Interface parts](#interface-parts)
 - [Built-in dashboards](#built-in-dashboards)
 - [Managing dashboards](#managing-dashboards)
 - [YAML dashboards](#yaml-dashboards)
@@ -9,11 +10,17 @@
 - [View types](#view-types)
 - [Sections view](#sections-view)
 
+## Interface parts
+
+Sidebar (header with **Sidebar toggle**, dashboards and pages, then **Settings**, **Notifications** and the user profile at the bottom; hidden on phones), toolbar (page title, a tab per view, then **Add to Home Assistant**, **Search Home Assistant**, **Edit dashboard**, moved into the menu on narrow screens), and the view with badges, sections and cards. **Settings**, **Add to Home Assistant** and **Edit dashboard** are shown only to administrators. Sidebar order and hidden items are per user: **User profile** > **Appearance** > **Change the order and hide items from the sidebar** > **Edit**, drag and toggle, **Save**; three dots > **Reset to defaults** restores it.
+
 ## Built-in dashboards
 
-Cannot be deleted and allow limited editing: Overview (Home), Activity, History, Energy, To-do lists (sidebar by default; Home only while it is the default), plus Lights, Security, Climate, Maintenance under **Settings** > **Dashboards**. Map is editable. Home groups entities by area, so an entity missing there usually has no area, or its type is not shown automatically. Security supports favorites and active alerts (**Alert** or **Warning**) through its edit button.
+Cannot be deleted and allow limited editing: Overview, Activity, History, Energy, To-do lists (sidebar by default; Overview only while it is the default), plus Lights, Security, Climate, Maintenance under **Settings** > **Dashboards**. Map can be renamed, deleted or duplicated like a user dashboard; its cards need take control. Security supports favorites and active alerts (**Alert** or **Warning**) through its edit button.
 
-Editing a generated dashboard asks you to take control: it stops updating itself, and that dashboard cannot be returned to automatic updates. A new default dashboard can be created instead.
+**Overview** is generated from devices and areas and stays current: favorites and areas at the top (area tiles by floor), then topic summaries (lights, climate, security, media players, maintenance, energy). An entity missing there usually has no area, or its type is not shown automatically. It cannot be taken over; **Edit overview** offers only: **Welcome message**, **Favorite entities** (**Add favorite**), **Suggested entities** (fill only space favorites leave), which **Summaries** show and their order (a summary appears only with something to show), and **Add shortcut** (navigation path, label, icon, color). Cards cannot be moved or deleted one by one: pin with favorites, reorder floors and areas, or hide the entity (entity settings > **Visible** off; it keeps working but generated dashboards drop it). For full control, build a dashboard from scratch.
+
+**Take control** applies to dashboards made from a template (**Overview (Legacy)**, **Map**): edit > three dots > **Take control**. Irreversible: it stops updating itself; create a new one from the template to get a generated one again. **Overview (Legacy)** lets you choose **Areas to display** without taking control. Scratch dashboards need none.
 
 ## Managing dashboards
 
@@ -21,11 +28,13 @@ Under **Settings** > **Dashboards**.
 
 | Task | Steps |
 |---|---|
-| Create | **Add dashboard**: a suggested template or **New dashboard from scratch**; name, icon, admin only, show in sidebar |
+| Create | **Add dashboard**: **New dashboard from scratch** (one sections view with **New section**), a template under **Dashboards**, or a webpage; **Title** (sets the **URL**, which does not follow later title changes), **Icon**, **Admin-only**, **Add to sidebar** |
+| Add cards | **Edit dashboard** > **Add card** in a section: **By entity** (pick entities, then a suggested card) or **By card**; drag to rearrange; **Done** |
+| Duplicate | Overflow menu > **Duplicate**: copies views and cards with title "(copy)"; **Admin-only** and **Add to sidebar** are not copied. Links to the original are redirected to the copy, except URLs typed in card text such as Markdown. UI dashboards and Map only |
+| Admin-only | Overflow menu > **Edit** > **Admin-only** > **Update**. Hides the dashboard from non-admins, not its entities. Not allowed on the default dashboard |
 | Default for all (admin) | Dashboard menu > **Set as default** |
 | Personal default | **User profile** > **Appearance** > **Dashboard**. Per user: give a wall tablet its own user |
 | Sidebar entry | Overflow menu > **Edit** > **Add to sidebar** (not for Overview) |
-| Sidebar order | **User profile** > **Appearance** > **Change the order and hide items from the sidebar**; **Reset to defaults** |
 | Background for all views | Edit dashboard > **Edit title** > **Background** (not YAML or generated dashboards) |
 | Undo, redo | Buttons at the top while editing |
 | Delete | Select > **Delete**. Permanent. Only UI-created dashboards can be deleted |
@@ -54,7 +63,7 @@ Dashboard keys need a hyphen. Required: `mode`, `filename`, `title`. `resources`
 
 ## Views
 
-Views are tabs. Add one with the edit button and **+**; not possible on built-in dashboards.
+Views are tabs. Add one with the edit button and **+**; not possible on built-in dashboards. Reorder in edit mode by dragging a tab (touch: drag handle; keyboard: <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>), then **Done**.
 
 | Key | Notes |
 |---|---|
@@ -83,11 +92,11 @@ Converting a view to sections creates an **additional** view with the cards unde
 
 ## Sections view
 
-- Settings: maximum sections wide; dense section placement fills gaps at the cost of order control.
+- Settings: **Max sections side by side** (`max_columns`, default 4; smaller screens fit fewer, phones stack); dense section placement fills gaps at the cost of order control.
 - Header: a title card (Markdown, templates allowed) plus badges; `layout` is `start`, `center` (default) or `responsive`; `badges_position` is `top` or `bottom` (default).
 - Footer: one card that stays visible while scrolling; `max_width` default 600.
 - Sections: **Manual**, **Automatic** (common controls, a device, or entities by type within areas, floors, devices or labels; stays current until converted to manual), or pasted.
-- Per section: visibility conditions, `theme`, and `background` (`true`, or `color` and `opacity` with default 50).
+- Per section: visibility conditions, `theme`, `background` (`true`, or `color` and `opacity` with default 50), and **Width** on the **Appearance** tab (`column_span`, default 1, capped by `max_columns` and screen). Cards keep their size, so a wider section fits more per row; **Full width card** cards stretch.
 
 ## Sources
 
@@ -100,3 +109,4 @@ Adapted from the Home Assistant documentation (CC BY-NC-SA 4.0), summarised and 
 - https://www.home-assistant.io/dashboards/masonry/
 - https://www.home-assistant.io/dashboards/panel/
 - https://www.home-assistant.io/dashboards/sidebar/
+- https://www.home-assistant.io/dashboards/customizing-the-sidebar/

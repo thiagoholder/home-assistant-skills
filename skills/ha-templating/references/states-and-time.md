@@ -24,7 +24,7 @@ Entity IDs are lowercase letters, digits and underscores; dot or bracket access 
 
 ## State object
 
-`states.<domain>.<object_id>` offers `state`, `state_with_unit` (templates only, rounded as displayed), `attributes`, `name`, `entity_id`, `domain`, `object_id`, `last_changed`, `last_updated`, `last_reported` (all UTC) and `context`. For a missing entity the object is `none`, so check before going deeper.
+`states.<domain>.<object_id>` offers `state`, `state_with_unit` (templates only, rounded as displayed), `attributes`, `name` (full name, including the device name by default; `entity_name()` gives only the entity part, same as `name` for an entity without a unique ID), `entity_id`, `domain`, `object_id`, `last_changed`, `last_updated`, `last_reported` (all UTC) and `context`. For a missing entity the object is `none`, so check before going deeper.
 
 ## Finding entities
 

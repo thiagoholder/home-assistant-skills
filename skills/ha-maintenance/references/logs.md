@@ -4,7 +4,7 @@ Administrator rights required.
 
 ## View and download
 
-**Settings** > **System** > **Logs** shows Core errors and warnings, repeated messages merged with a count, reset at each restart. **Menu** > **Show raw logs** shows everything, including older messages. Search by word and filter by integration; the view is encoded in the page URL, so it can be bookmarked.
+**Settings** > **System** > **Logs** shows Core errors and warnings, repeated messages merged with a count, reset at each restart. **Menu** > **Show raw logs** shows everything, including older messages. Search by word, filter by integration (each shows its message count per level) and, in condensed logs only, by level (**Critical**, **Error**, **Warning**). For Core logs the page keeps the last search, filters and raw or condensed view until the browser tab closes; the view is also in the page URL, so it can be bookmarked.
 
 **Download logs** saves the selected log; in raw view you choose how many of the newest lines. OS also offers Supervisor, host, app and earlier-startup logs. For one integration, debug logging and diagnostics are described in https://www.home-assistant.io/docs/configuration/troubleshooting/.
 
